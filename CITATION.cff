@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or build on Frames, please credit Singularitree."
+type: software
+title: "Frames: change the focus after the shot"
+abstract: "A browser app that moves the focus of a finished photo or video. It estimates depth from the picture, simulates a real camera and lens, and traces the light through that lens on the user's own computer."
+authors:
+  - name: "Singularitree"
+version: 1.0.0
+date-released: 2026-12-23
+license: Apache-2.0
+repository-code: "https://github.com/Singularytree/frames"
+url: "https://github.com/Singularytree/frames"
+keywords:
+  - depth of field
+  - bokeh
+  - refocusing
+  - lens simulation
+  - photography
+  - cinematography

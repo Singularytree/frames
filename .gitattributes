@@ -1,0 +1,12 @@
+* -text
+*.pdf binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+engine/*.onnx.js -diff linguist-vendored
+engine/ort.* -diff linguist-vendored
+engine/media.js -diff linguist-vendored
+engine/*.jpg.js -diff linguist-generated
+engine/*.dep.js -diff linguist-generated
+engine/*.fil.js -diff linguist-generated
+engine/worker.js -diff linguist-generated

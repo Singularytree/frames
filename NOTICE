@@ -1,0 +1,24 @@
+Frames
+Copyright 2026 Singularitree
+https://github.com/Singularytree/frames
+
+This product includes Frames, created by Singularitree.
+
+ATTRIBUTION NOTICE
+If you share Frames, or anything built from it, section 4 of the Apache License 2.0
+asks you to pass this credit on. Please keep this line where people will see it:
+
+    Based on Frames by Singularitree, https://github.com/Singularytree/frames
+
+Good places are the NOTICE file, the documentation, or the About or credits screen of
+your app or website.
+
+This product also includes work by other people under their own licences:
+  Depth Anything V2 Small, (c) its authors, Apache License 2.0, converted to another number format
+  MI-GAN, (c) 2024 Picsart AI Research (PAIR), MIT License, generator only, stored in half precision
+  ONNX Runtime Web, (c) Microsoft Corporation, MIT License, adapted to start in a classic worker
+  Mediabunny, (c) its contributors, Mozilla Public License 2.0, unchanged
+  Barlow and Barlow Semi Condensed, (c) 2017 The Barlow Project Authors, SIL Open Font License 1.1
+  Syne, (c) 2017 The Syne Project Authors, SIL Open Font License 1.1, drawn as outlines in the wordmark
+  Sample photos by sigisagi, Michael Johnson and Radu Galan, CC BY-SA 3.0 or later, resized
+THIRD_PARTY.md has the sources, versions and full licence texts.
